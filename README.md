@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" width="960" alt="sicksociety // Firas Khalouaoui. Cybersecurity Engineering Student and Technical Manager at SecuriNets TEK-UP.">
+  <img src="assets/profile-hero.svg" width="960" alt="sicksociety // Firas Khalouaoui. Microsoft Azure and Entra ID Security. Cybersecurity Engineering Student and Technical Manager at SecuriNets TEK-UP.">
   <p>
     <a href="#featured-projects">Projects</a> ·
     <a href="#competitive--lab-platforms">Labs &amp; DSA</a> ·
@@ -59,7 +59,7 @@ I’m a **Cybersecurity Engineering student at TEK-UP University (Class of 2028)
 - **[NeetCode](https://neetcode.io/user/TitanVex473)** · C++ data structures and algorithms on the NeetCode 250 track. [Browse my solutions](https://github.com/sicksociety/neetcode-submissions).
 
 <p align="center">
-  <img src="assets/stats-card.svg" width="960" alt="CyberDefenders lab count and NeetCode C++ progress. Each metric identifies its source, with repository topic counts when available.">
+  <img src="assets/lab-progress.svg" width="960" alt="CyberDefenders lab count and NeetCode 250 progress, with verified difficulty counts and repository topic counts when available.">
 </p>
 
 ## Certifications

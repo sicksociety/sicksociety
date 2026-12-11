@@ -424,7 +424,7 @@ def main():
     parser.add_argument("--offline", action="store_true", help="render from local data without network access")
     options = parser.parse_args()
     ASSETS.mkdir(exist_ok=True)
-    platforms = ASSETS / "stats-card.svg"
+    platforms = ASSETS / "lab-progress.svg"
     github = ASSETS / "github-stats.svg"
     platform_state = saved_metrics(platforms)
     github_state = saved_metrics(github)
