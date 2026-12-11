@@ -25,6 +25,9 @@ TOKEN = os.getenv("GITHUB_TOKEN")
 LIMIT = 24 * 1024 * 1024
 COLORS = ("#58a6ff", "#3fb950", "#bc8cff", "#39c5cf", "#e3b341", "#f778ba")
 TRACKED_LANGUAGES = ("C++", "Python", "Go", "PowerShell", "TypeScript", "Shell")
+NEETCODE_DIFFICULTIES = (("Easy", 26, 60), ("Medium", 33, 155), ("Hard", 5, 35))
+NEETCODE_BASELINE = sum(solved for _, solved, _ in NEETCODE_DIFFICULTIES)
+NEETCODE_TOTAL = sum(total for _, _, total in NEETCODE_DIFFICULTIES)
 
 TOPICS = (
     "Arrays & Hashing", "Two Pointers", "Sliding Window", "Stack", "Binary Search",
@@ -320,21 +323,22 @@ def svg_card(path, title, description, state, body, *, height):
 
 def platform_card(path, state):
     cyber = state.get("cyber")
-    public_neet = state.get("neet")
     repo = state.get("repo") or {}
-    # A fresh repository count wins over a stale public profile count.
-    use_public = public_neet is not None and not state.get("use_repo")
+    scraped_count = state.get("neet") or 0
+    repo_cpp_count = repo.get("count", 0)
+    neet_count = max(scraped_count, repo_cpp_count, NEETCODE_BASELINE)
+    neet_value = f"{neet_count:,} / {NEETCODE_TOTAL}"
+    difficulty = " · ".join(
+        f"{name} {solved}/{total}" for name, solved, total in NEETCODE_DIFFICULTIES
+    )
     cyber_value = "50+" if cyber is None else f"{cyber:,}"
     cyber_source = "PROFILE BASELINE" if cyber is None else "CYBERDEFENDERS PROFILE"
-    if use_public:
-        neet_value, neet_source = f"{public_neet:,}", "NEETCODE PROFILE"
-        neet_label = "PUBLIC PROBLEMS SOLVED"
-    elif repo:
-        neet_value, neet_source = f"{repo['count']:,}", "GITHUB REPOSITORY"
-        neet_label = "C++ PROBLEMS IN REPOSITORY"
+    if neet_count == NEETCODE_BASELINE:
+        neet_source = "VERIFIED BASELINE"
+    elif neet_count == scraped_count:
+        neet_source = "NEETCODE PROFILE · DIFFICULTY BASELINE"
     else:
-        neet_value, neet_source = "64", "CV BASELINE"
-        neet_label = "NEETCODE 250 PROBLEMS"
+        neet_source = "GITHUB REPOSITORY · DIFFICULTY BASELINE"
     topics = sorted(repo.get("topics", {}).items(), key=lambda item: (-item[1], item[0]))
     footer = ["NeetCode 250 · C++ data structures and algorithms"]
     if repo:
@@ -346,26 +350,28 @@ def platform_card(path, state):
             else:
                 footer.append(detail)
     footer_markup = "\n  ".join(
-        f'<text x="30" y="{212 + 22 * index}" class="small">{escape(line)}</text>'
+        f'<text x="30" y="{232 + 22 * index}" class="small">{escape(line)}</text>'
         for index, line in enumerate(footer)
     )
     body = f"""
-  <path d="M480 25V174M29 183H931" stroke="#303d4d"/>
+  <path d="M480 25V194M29 203H931" stroke="#303d4d"/>
   <rect x="30" y="27" width="5" height="23" rx="2.5" fill="#3fb950"/>
   <rect x="509" y="27" width="5" height="23" rx="2.5" fill="#58a6ff"/>
   <text x="47" y="46" class="heading">CyberDefenders</text>
-  <text x="526" y="46" class="heading">NeetCode</text>
+  <text x="526" y="46" class="heading">NeetCode 250</text>
   <text x="30" y="108" class="value green">{cyber_value}</text>
   <text x="509" y="108" class="value blue">{neet_value}</text>
   <text x="30" y="136" class="label">BLUE TEAM &amp; DFIR LABS</text>
-  <text x="509" y="136" class="label">{neet_label}</text>
+  <text x="509" y="136" class="label">PROBLEMS SOLVED</text>
   <text x="30" y="161" class="small">{cyber_source}</text>
   <text x="509" y="161" class="small">{neet_source}</text>
+  <text x="509" y="185" class="small">{difficulty}</text>
   {footer_markup}"""
     svg_card(
         path, "Competitive and lab platforms",
-        f"CyberDefenders: {cyber_value} labs. NeetCode: {neet_value} solved. {' · '.join(footer)}",
-        state, body, height=236 + 22 * (len(footer) - 1),
+        f"CyberDefenders: {cyber_value} labs. NeetCode: {neet_value} solved. "
+        f"Verified difficulty baseline: {difficulty}. {' · '.join(footer)}",
+        state, body, height=256 + 22 * (len(footer) - 1),
     )
 
 
@@ -432,17 +438,16 @@ def main():
             "neet": collect(
                 "NeetCode", public_count, "https://neetcode.io/user/TitanVex473",
                 ("problemsSolved", "totalSolved", "totalProblemsSolved", "solvedCount"),
-                r"(?:problems\s+solved|solved\s+problems)", cap=20_000,
+                r"(?:problems\s+solved|solved\s+problems)", cap=NEETCODE_TOTAL,
             ),
             "repo": collect("NeetCode repository", repository_progress),
         }
         platform_state.update({key: value for key, value in updates.items() if value is not None})
-        if updates["neet"] is not None or updates["repo"] is not None:
-            platform_state["use_repo"] = updates["neet"] is None
         for key, function in (("activity", github_activity), ("languages", github_languages)):
             value = collect(f"GitHub {key}", function)
             if value is not None:
                 github_state[key] = value
+    platform_state.pop("use_repo", None)
     platform_card(platforms, platform_state)
     activity_card(github, github_state)
 

@@ -8,7 +8,7 @@
   </p>
 </div>
 
-I’m a **Cybersecurity Engineering student at TEK-UP University (Class of 2028)** and **Technical Manager at SecuriNets TEK-UP**, where I lead a technical team of 20+ members. My work spans memory forensics, static malware analysis and reverse engineering, Azure cloud security, DevSecOps, and infrastructure automation. I practice competitive programming in C++.
+I’m a **Cybersecurity Engineering student at TEK-UP University (Class of 2028)** and **Technical Manager at SecuriNets TEK-UP**, where I lead a technical team of 20+ members. My work spans Microsoft Azure & Entra ID architecture, static malware analysis and reverse engineering, Azure cloud security, DevSecOps, and infrastructure automation. I practice competitive programming in C++.
 
 > **Friendly CTF 2026 · 137 teams · one server.** I operated rCTF v2 with per-team Docker containers, restored stability during a memory bottleneck by capping concurrent instances, and reviewed the incident using server logs. [Event repository](https://github.com/Securinets-TEKUP/friendly-ctf-2026) · [Deployment write-up](https://medium.com/@khalouaoui.firas.tn/how-to-run-a-ctf-platform-and-per-team-docker-instances-on-a-single-server-3236850240c1)
 
@@ -66,7 +66,6 @@ I’m a **Cybersecurity Engineering student at TEK-UP University (Class of 2028)
 
 | Microsoft credential | Exam |
 | :-- | :-- |
-| Azure Security Engineer Associate | [![AZ-500](https://img.shields.io/badge/AZ--500-20558b?style=flat-square)](https://learn.microsoft.com/en-us/credentials/certifications/azure-security-engineer/) |
 | Identity and Access Administrator Associate | [![SC-300](https://img.shields.io/badge/SC--300-20558b?style=flat-square)](https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/) |
 | Azure Network Engineer Associate | [![AZ-700](https://img.shields.io/badge/AZ--700-20558b?style=flat-square)](https://learn.microsoft.com/en-us/credentials/certifications/azure-network-engineer-associate/) |
 | Azure Administrator Associate | [![AZ-104](https://img.shields.io/badge/AZ--104-20558b?style=flat-square)](https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/) |
@@ -126,14 +125,3 @@ I’m a **Cybersecurity Engineering student at TEK-UP University (Class of 2028)
     <img src="assets/github-contribution-grid-snake.svg" width="960" alt="Animated snake moving through the GitHub contribution grid.">
   </picture>
 </p>
-
-<details>
-<summary>Profile automation setup</summary>
-
-1. Commit these files to the default branch of the public <code>sicksociety/sicksociety</code> repository.
-2. Under **Settings → Actions → General**, allow GitHub Actions and the pinned <code>actions/checkout</code> and <code>Platane/snk</code> actions. Both workflows explicitly request <code>contents: write</code> for their publishing job. Repository or organization settings and branch rules must permit <code>GITHUB_TOKEN</code> to push to the default branch. No personal access token is needed.
-3. Open **Actions** and run **Update profile stats** and **Build contribution snake** once using **Run workflow** on the default branch. Afterward they run daily at 04:17 and 04:43 UTC. Both publish their SVGs to <code>assets/</code>; GitHub Pages is unnecessary.
-
-The platform card checks the public CyberDefenders and NeetCode pages. If NeetCode doesn’t expose a usable count, it uses C++ solutions from the submissions repository. The repository scan deduplicates numbered or slugged problem paths and displays topic counts when folders match NeetCode topics. Previously collected counts stay visible if a source is unavailable. The GitHub activity card uses the contribution calendar for its streak and sizes the six featured languages by their share of bytes across public, non-fork repositories. GitHub groups Bash under Shell. Starter cards are included so the profile can render before the first run.
-
-</details>

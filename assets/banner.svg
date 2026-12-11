@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="316" viewBox="0 0 960 316" role="img" aria-labelledby="title description">
   <title id="title">sicksociety // Firas Khalouaoui</title>
-  <desc id="description">Cybersecurity Engineering Student and Technical Manager at SecuriNets TEK-UP. Focused on DFIR, cloud security, CTF infrastructure, systems and malware research.</desc>
+  <desc id="description">Cybersecurity Engineering Student and Technical Manager at SecuriNets TEK-UP. Focused on Microsoft Azure and Entra ID security, CTF infrastructure, systems and malware research.</desc>
   <defs>
     <linearGradient id="background" x2="1" y2="1">
       <stop stop-color="#0d1117"/>
@@ -68,7 +68,7 @@
       <text fill="#7ee787">$</text>
       <g transform="translate(27)" fill="#a5d6ff">
         <g class="copy">
-          <text class="role first">DFIR &amp; Memory Forensics</text>
+          <text class="role first">Microsoft Azure &amp; Entra ID Security</text>
           <text class="role second">Cloud Security &amp; DevSecOps</text>
           <text class="role third">CTF Author &amp; Technical Manager @ SecuriNets TEK-UP</text>
           <text class="role fourth">Systems &amp; Malware Research</text>
