@@ -34,9 +34,9 @@ I’m a **Cybersecurity Engineering student at TEK-UP University (Class of 2028)
       <code>Python</code> <code>Static analysis</code> <code>Entropy</code>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/sicksociety/ctf-template">ctf-template</a></strong><br>
-      Docker template for interactive Netcat challenges with attempt limits.<br>
-      <code>Docker</code> <code>Netcat</code> <code>CTF</code>
+      <strong><a href="https://github.com/sicksociety/kodekloud-engineer">kodekloud-engineer</a></strong><br>
+      Automates SSH key deployment and sudo setup across KodeKloud Engineer labs.<br>
+      <code>Bash</code> <code>SSH</code> <code>Linux</code>
     </td>
   </tr>
   <tr>
@@ -46,9 +46,9 @@ I’m a **Cybersecurity Engineering student at TEK-UP University (Class of 2028)
       <code>C++</code> <code>DSA</code> <code>LeetCode</code>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/sicksociety/dotfiles">dotfiles</a></strong><br>
-      Terminal-first workstation configuration for Linux.<br>
-      <code>chezmoi</code> <code>LazyVim</code> <code>tmux</code> <code>Hyprland</code> <code>dwm</code>
+      <strong><a href="https://github.com/sicksociety/linux-init">linux-init</a></strong><br>
+      Bash provisioning for Linux and WSL with a ready-to-use digital forensics toolkit.<br>
+      <code>Bash</code> <code>WSL</code> <code>Volatility</code> <code>Chainsaw</code>
     </td>
   </tr>
 </table>
