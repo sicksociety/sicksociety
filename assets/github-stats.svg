@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="278" viewBox="0 0 960 278" role="img" aria-labelledby="title description">
+  <title id="title">GitHub activity and language breakdown</title>
+  <desc id="description">GitHub commit contributions, contribution streaks, and selected public source languages by byte share.</desc>
+  <metadata>{}</metadata>
+  <style>
+    text { font-family: ui-monospace, Consolas, "Liberation Mono", monospace }
+    .heading { fill: #f0f6fc; font-size: 23px; font-weight: 700 }
+    .value { fill: #f0f6fc; font-size: 43px; font-weight: 700 }
+    .label { fill: #aebed0; font-size: 15px }
+    .small { fill: #aebed0; font-size: 14px }
+    .blue { fill: #79baff }
+    .green { fill: #7ee787 }
+  </style>
+  <rect x="1" y="1" width="958" height="276" rx="16" fill="#0d1117" stroke="#4b6480" stroke-width="2"/>
+  
+  <path d="M455 24V222M28 230H932" stroke="#303d4d"/>
+  <text x="30" y="49" class="heading">GitHub activity</text>
+  <text x="485" y="49" class="heading">Language breakdown</text>
+  <text x="30" y="111" class="value blue">—</text><text x="30" y="134" class="label">Commits</text><text x="255" y="111" class="value ">—</text><text x="255" y="134" class="label">Contributions</text><text x="30" y="186" class="value green">—</text><text x="30" y="209" class="label">Current streak</text><text x="255" y="186" class="value ">—</text><text x="255" y="209" class="label">Longest streak</text>
+  <text x="485" y="89" class="small">C++</text><rect x="692" y="80" width="183" height="7" rx="3" fill="#243347"/><text x="930" y="89" text-anchor="end" class="small">—</text><text x="485" y="115" class="small">Python</text><rect x="692" y="106" width="183" height="7" rx="3" fill="#243347"/><text x="930" y="115" text-anchor="end" class="small">—</text><text x="485" y="141" class="small">Go</text><rect x="692" y="132" width="183" height="7" rx="3" fill="#243347"/><text x="930" y="141" text-anchor="end" class="small">—</text><text x="485" y="167" class="small">PowerShell</text><rect x="692" y="158" width="183" height="7" rx="3" fill="#243347"/><text x="930" y="167" text-anchor="end" class="small">—</text><text x="485" y="193" class="small">TypeScript</text><rect x="692" y="184" width="183" height="7" rx="3" fill="#243347"/><text x="930" y="193" text-anchor="end" class="small">—</text><text x="485" y="219" class="small">Shell / Bash</text><rect x="692" y="210" width="183" height="7" rx="3" fill="#243347"/><text x="930" y="219" text-anchor="end" class="small">—</text>
+  <text x="30" y="255" class="small">Awaiting the first successful stats sync</text>
+  <text x="485" y="255" class="small">Share of bytes in public source repositories</text>
+</svg>

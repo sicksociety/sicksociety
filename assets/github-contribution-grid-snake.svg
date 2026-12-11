@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="114" viewBox="0 0 960 114" role="img" aria-labelledby="title">
+  <title id="title">Contribution animation awaiting its first sync</title>
+  <defs>
+    <pattern id="cells" width="13" height="13" patternUnits="userSpaceOnUse">
+      <rect width="9" height="9" rx="2" fill="#d8e1e9"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="112" rx="16" fill="#f6f8fa" stroke="#8c9eaf" stroke-width="2"/>
+  <rect x="480" y="22" width="449" height="72" fill="url(#cells)"/>
+  <g font-family="ui-monospace, Consolas, monospace">
+    <text x="30" y="48" fill="#17283a" font-size="21" font-weight="700">Contribution grid</text>
+    <text x="30" y="75" fill="#405873" font-size="15">Animation appears after the first sync.</text>
+  </g>
+</svg>

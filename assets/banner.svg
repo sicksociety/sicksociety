@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="316" viewBox="0 0 960 316" role="img" aria-labelledby="title description">
+  <title id="title">sicksociety // Firas Khalouaoui</title>
+  <desc id="description">Cybersecurity Engineering Student and Technical Manager at SecuriNets TEK-UP. Focused on DFIR, cloud security, CTF infrastructure, systems and malware research.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#101e2c"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#58a6ff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#25425a" stroke-opacity=".55"/>
+      <circle cx="0" cy="0" r="1.4" fill="#467493"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="314" rx="16"/></clipPath>
+    <clipPath id="typing" clipPathUnits="userSpaceOnUse">
+      <rect class="reveal" width="548" height="27" y="-21"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace }
+      .sans { font-family: system-ui, -apple-system, "Segoe UI", sans-serif }
+      .role { opacity: 0 }
+      .role.first { opacity: 1 }
+      @supports (animation-name: show-role) {
+        .role, .role.first { opacity: 0; animation: show-role 24s linear infinite }
+        .role.second { animation-delay: 6s }
+        .role.third { animation-delay: 12s }
+        .role.fourth { animation-delay: 18s }
+        .copy { clip-path: url(#typing) }
+        .reveal { transform-origin: left center; animation: type 6s steps(47, end) infinite }
+      }
+      @keyframes show-role {
+        0%, 23.5% { opacity: 1 }
+        25%, 100% { opacity: 0 }
+      }
+      @keyframes type {
+        0% { transform: scaleX(0) }
+        40%, 100% { transform: scaleX(1) }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .role, .role.first { animation: none; opacity: 0 }
+        .role.first { opacity: 1 }
+        .copy { clip-path: none }
+        .reveal { animation: none }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <path d="M0 0H960V316H0Z" fill="url(#background)"/>
+    <path d="M640 0H960V316H640Z" fill="url(#grid)"/>
+    <ellipse cx="804" cy="181" rx="164" ry="144" fill="url(#halo)"/>
+    <path d="M640 42V316M0 42H960" fill="none" stroke="#303e50"/>
+    <path d="M0 0H960V41H0Z" fill="#0d1117"/>
+    <circle cx="24" cy="21" r="4" fill="#f47067"/>
+    <circle cx="40" cy="21" r="4" fill="#e3b341"/>
+    <circle cx="56" cy="21" r="4" fill="#3fb950"/>
+    <text x="77" y="26" fill="#aebed0" font-size="14" class="mono">sicksociety@github:~</text>
+    <text x="932" y="26" fill="#aebed0" font-size="13" class="mono" text-anchor="end">TUNIS, TN</text>
+
+    <text x="37" y="95" fill="#7ee787" font-size="18" font-weight="700" class="mono">sicksociety <tspan fill="#8babc5">//</tspan></text>
+    <text x="35" y="150" fill="#f0f6fc" font-size="51" font-weight="700" class="sans">Firas Khalouaoui</text>
+    <path d="M37 175H601" stroke="#303e50"/>
+
+    <g transform="translate(39 220)" class="mono" font-size="18" font-weight="700">
+      <text fill="#7ee787">$</text>
+      <g transform="translate(27)" fill="#a5d6ff">
+        <g class="copy">
+          <text class="role first">DFIR &amp; Memory Forensics</text>
+          <text class="role second">Cloud Security &amp; DevSecOps</text>
+          <text class="role third">CTF Author &amp; Technical Manager @ SecuriNets TEK-UP</text>
+          <text class="role fourth">Systems &amp; Malware Research</text>
+        </g>
+      </g>
+    </g>
+    <text x="38" y="272" fill="#aebed0" font-size="16" class="mono">CYBERSECURITY ENGINEERING / TEK-UP 2028</text>
+
+    <g transform="translate(800 178)" fill="none">
+      <circle r="99" stroke="#2c516f" stroke-dasharray="2 7"/>
+      <circle r="76" stroke="#385f7f"/>
+      <circle r="52" stroke="#264964"/>
+      <path d="M-115 0H115M0-115V115M-70-70L70 70M-70 70L70-70" stroke="#315471" stroke-opacity=".65"/>
+      <path d="M50-57A76 76 0 0 1 75 11M-72 23A76 76 0 0 1-74-19" stroke="#58a6ff" stroke-width="3" stroke-linecap="round"/>
+      <path d="M0-34L29-17V17L0 34-29 17V-17Z" fill="#14283a" stroke="#58a6ff" stroke-width="2"/>
+      <path d="M0 0L-29-17M0 0L29-17M0 0V34" stroke="#58a6ff" stroke-width="2"/>
+      <path d="M0-34V-63H-38L-68-82M29 17H61L87 43M-29 17H-52L-81 49" stroke="#7ee787" stroke-width="1.5"/>
+      <circle cx="-68" cy="-82" r="4" fill="#7ee787"/>
+      <circle cx="87" cy="43" r="4" fill="#7ee787"/>
+      <circle cx="-81" cy="49" r="4" fill="#7ee787"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="958" height="314" rx="16" fill="none" stroke="#4b6480" stroke-width="2"/>
+</svg>

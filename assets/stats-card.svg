@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="236" viewBox="0 0 960 236" role="img" aria-labelledby="title description">
+  <title id="title">Competitive and lab platforms</title>
+  <desc id="description">CyberDefenders: 50+ labs. NeetCode: 64 solved. NeetCode 250 · C++ data structures and algorithms</desc>
+  <metadata>{}</metadata>
+  <style>
+    text { font-family: ui-monospace, Consolas, "Liberation Mono", monospace }
+    .heading { fill: #f0f6fc; font-size: 23px; font-weight: 700 }
+    .value { fill: #f0f6fc; font-size: 43px; font-weight: 700 }
+    .label { fill: #aebed0; font-size: 15px }
+    .small { fill: #aebed0; font-size: 14px }
+    .blue { fill: #79baff }
+    .green { fill: #7ee787 }
+  </style>
+  <rect x="1" y="1" width="958" height="234" rx="16" fill="#0d1117" stroke="#4b6480" stroke-width="2"/>
+  
+  <path d="M480 25V174M29 183H931" stroke="#303d4d"/>
+  <rect x="30" y="27" width="5" height="23" rx="2.5" fill="#3fb950"/>
+  <rect x="509" y="27" width="5" height="23" rx="2.5" fill="#58a6ff"/>
+  <text x="47" y="46" class="heading">CyberDefenders</text>
+  <text x="526" y="46" class="heading">NeetCode</text>
+  <text x="30" y="108" class="value green">50+</text>
+  <text x="509" y="108" class="value blue">64</text>
+  <text x="30" y="136" class="label">BLUE TEAM &amp; DFIR LABS</text>
+  <text x="509" y="136" class="label">NEETCODE 250 PROBLEMS</text>
+  <text x="30" y="161" class="small">PROFILE BASELINE</text>
+  <text x="509" y="161" class="small">CV BASELINE</text>
+  <text x="30" y="212" class="small">NeetCode 250 · C++ data structures and algorithms</text>
+</svg>
