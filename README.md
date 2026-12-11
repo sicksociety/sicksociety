@@ -66,11 +66,10 @@ I’m a **Cybersecurity Engineering student at TEK-UP University (Class of 2028)
 
 | Microsoft credential | Exam |
 | :-- | :-- |
-| Identity and Access Administrator Associate | [![SC-300](https://img.shields.io/badge/SC--300-20558b?style=flat-square)](https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/) |
-| Azure Network Engineer Associate | [![AZ-700](https://img.shields.io/badge/AZ--700-20558b?style=flat-square)](https://learn.microsoft.com/en-us/credentials/certifications/azure-network-engineer-associate/) |
-| Azure Administrator Associate | [![AZ-104](https://img.shields.io/badge/AZ--104-20558b?style=flat-square)](https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/) |
-| Security, Compliance, and Identity Fundamentals | [![SC-900](https://img.shields.io/badge/SC--900-20558b?style=flat-square)](https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/) |
-| Azure Fundamentals | [![AZ-900](https://img.shields.io/badge/AZ--900-20558b?style=flat-square)](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/) |
+| Identity and Access Administrator Associate | [![SC-300](https://img.shields.io/badge/SC--300-20558b?style=flat-square)](https://learn.microsoft.com/api/credentials/share/en-us/sicksociety-2335/4FA4B6F794D47B99?sharingId=61B8E491FD6599CD) |
+| Azure Administrator Associate | [![AZ-104](https://img.shields.io/badge/AZ--104-20558b?style=flat-square)](https://learn.microsoft.com/api/credentials/share/en-us/sicksociety-2335/21C59E753FE05133?sharingId=61B8E491FD6599CD) |
+| Security, Compliance, and Identity Fundamentals | [![SC-900](https://img.shields.io/badge/SC--900-20558b?style=flat-square)](https://learn.microsoft.com/api/credentials/share/en-us/sicksociety-2335/214B3C848C7D3B4B?sharingId=61B8E491FD6599CD) |
+| Azure Fundamentals | [![AZ-900](https://img.shields.io/badge/AZ--900-20558b?style=flat-square)](https://learn.microsoft.com/api/credentials/share/en-us/sicksociety-2335/5E7B504CCBE5FF7B?sharingId=61B8E491FD6599CD) |
 
 ## Tooling
 
